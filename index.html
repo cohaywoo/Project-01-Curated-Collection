@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Work</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            padding: 40px;
+            margin-top: 40px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+
+        h1 {
+            color: #2c3e50;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #7f8c8d;
+            font-size: 1.2em;
+        }
+
+        .github-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: #24292e;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 6px;
+            text-decoration: none;
+            margin: 20px 0;
+            transition: background 0.3s ease;
+            font-weight: 500;
+        }
+
+        .github-link:hover {
+            background: #0366d6;
+            transform: translateY(-2px);
+        }
+
+        .github-icon {
+            width: 24px;
+            height: 24px;
+        }
+
+        .content {
+            margin-top: 30px;
+        }
+
+        .section {
+            margin-bottom: 30px;
+        }
+
+        .section h2 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            font-size: 1.8em;
+        }
+
+        .section p {
+            color: #555;
+            font-size: 1.1em;
+            margin-bottom: 15px;
+        }
+
+        .work-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .work-item {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+            transition: transform 0.2s ease;
+        }
+
+        .work-item:hover {
+            transform: translateX(5px);
+        }
+
+        .work-item h3 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+
+        .work-item p {
+            color: #666;
+            font-size: 0.95em;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 2px solid #f0f0f0;
+            color: #7f8c8d;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .social-links a {
+            color: #667eea;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .social-links a:hover {
+            color: #764ba2;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Why Achievements Are Great to Use in Real Life</h1>
+            <p class="subtitle">A Curated Collection by C. Haywood</p>
+            
+            <a href="https://github.com/cohaywoo/Project-01-Curated-Collection" class="github-link" target="_blank">
+                <svg class="github-icon" viewBox="0 0 16 16" fill="currentColor">
+                    <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
+                </svg>
+                View on GitHub
+            </a>
+        </header>
+
+        <div class="content">
+            <section class="section">
+                <h2>Introduction</h2>
+                <p>
+                    Why achievements are a great object to use in real life. They can help you stay on track with your goals, and you can make it into a game. Video games use them to help you stay motivated and stay on the plan. Like in games, they use XP bars, levels, badges, and streaks to keep you looped in the game. 
+                </p>
+                <p>
+                    When I work out, I use a tracker to keep all my information in one area to track my results. The tracker also has a streak system in place to keep me on track every day. I think of it like a game with hitting my achievement on hitting my weight and the gains I want. 
+                </p>
+                <p>
+                    This curated collection explores how achievement systems influence motivation and goal pursuit beyond gaming environments. The curation has a vast amount of information from different styles of sources and articles.
+                </p>
+            </section>
+
+            <section class="section">
+                <h2>Category 1: Foundations of Achievement Systems</h2>
+                
+                <div class="work-item">
+                    <h3><a href="https://selfdeterminationtheory.org/SDT/documents/2000_RyanDeci_SDT.pdf" target="_blank" style="color: #667eea; text-decoration: none;">Self-Determination Theory and the Facilitation of Intrinsic Motivation</a></h3>
+                    <p><strong>Type:</strong> Academic Article (Ryan & Deci, 2000)</p>
+                    <p><strong>What it covers:</strong> Gives a self-determination theory. Helps the reader understand what determinations are in real life. Also, how to control their progress to goals and their actions.</p>
+                    <p><strong>Why it's valuable:</strong> It helps with leveling, streaks, and measurable help with achievements that help daily life.</p>
+                    <p><strong>Who it benefits:</strong> Psychology students, educators, researchers, and designers interested in motivation theory and behavioral engagement.</p>
+                    <p><strong>Limitations:</strong> The article is theoretical and does not focus specifically on video games or modern digital tools.</p>
+                </div>
+
+                <div class="work-item">
+                    <h3><a href="https://www.psychologyofgames.com/2016/07/why-do-achievements-trophies-and-badges-work/" target="_blank" style="color: #667eea; text-decoration: none;">Why Do Achievements, Trophies, and Badges Work?</a></h3>
+                    <p><strong>Type:</strong> Psychology of Games (2016)</p>
+                    <p><strong>What it covers:</strong> Gives the motivation by using achievements. It helps players stay focused on the game long term.</p>
+                    <p><strong>Why it's valuable:</strong> Provides a strong insight into why the achievement system works well.</p>
+                    <p><strong>Who it benefits:</strong> Helps people who are studying game design.</p>
+                    <p><strong>Limitations:</strong> It does not give a real-world example but provides good fundamentals.</p>
+                </div>
+
+                <div class="work-item">
+                    <h3><a href="https://www.mindtools.com/aznjntj/mcclellands-human-motivation-theory/#google_vignette" target="_blank" style="color: #667eea; text-decoration: none;">McClelland's Human Motivation Theory</a></h3>
+                    <p><strong>Type:</strong> Article (MindTools)</p>
+                    <p><strong>What it covers:</strong> The article gives influence on behavior and how long-term goals are pursued. The higher the achievement the challenge that people seek. Also gives positive feedback on why the achievements help in daily life.</p>
+                    <p><strong>Why it's valuable:</strong> Gives the reader the foundation on why motivation goes hand in hand with achievement, being very helpful in real life.</p>
+                    <p><strong>Who it benefits:</strong> Students, educators, psychologists, and designers who will benefit from reading this article.</p>
+                    <p><strong>Limitations:</strong> It is a peer review and not their own original research.</p>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2>Category 2: Academic Research and Evidence</h2>
+                
+                <div class="work-item">
+                    <h3><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12839196/" target="_blank" style="color: #667eea; text-decoration: none;">Achievement Motivation, Meaning in Life, and Well-Being Among Video Game Players</a></h3>
+                    <p><strong>Type:</strong> Academic Article</p>
+                    <p><strong>What it covers:</strong> Gives great information about how psychology aspect on meaning of life. The research involved about 300 people who played video games, which gave great input on why achievements help with positivity in real life.</p>
+                    <p><strong>Why it's valuable:</strong> It's beyond opinion-based and is a more research-heavy article. Shows how using the goal is a good outcome. Also, how meaningful and emotionally attractive.</p>
+                    <p><strong>Who it benefits:</strong> For someone who is studying psychology and researching why games help people.</p>
+                    <p><strong>Limitations:</strong> The study mainly focuses on video game players and not much on people who are not gamers.</p>
+                </div>
+
+                <div class="work-item">
+                    <h3><a href="https://link.springer.com/article/10.1007/s10648-019-09498-w" target="_blank" style="color: #667eea; text-decoration: none;">The Gamification of Learning: a Meta-analysis</a></h3>
+                    <p><strong>Type:</strong> Academic Article (Educational Psychology Review)</p>
+                    <p><strong>What it covers:</strong> The study looks at a lot of gamification experiments and compares the sizes of the effects of different implementations. It finds out which game elements are most consistently linked to good student outcomes.</p>
+                    <p><strong>Why it's valuable:</strong> The source has tons of different studies on why it's valuable. It gives a strong project themed on achievements and not just gaming play.</p>
+                    <p><strong>Who it benefits:</strong> Students and psychology majors, and helps them build tools or systems for their achievements.</p>
+                    <p><strong>Limitations:</strong> It focuses on all daily life achievements.</p>
+                </div>
+
+                <div class="work-item">
+                    <h3><a href="https://educationaldatamining.org/EDM2025/proceedings/2025.EDM.poster-demo-papers.260/index.html" target="_blank" style="color: #667eea; text-decoration: none;">Choosing to Learn: Achievement Goals, Immersion, and Competition in Non-Educational Gaming</a></h3>
+                    <p><strong>Type:</strong> Conference Poster (EDM 2025)</p>
+                    <p><strong>What it covers:</strong> Investigates achievement goal orientations. Like a leaderboard influence and how motivation in non-racing environments.</p>
+                    <p><strong>Why it's valuable:</strong> By relating achievement motivation theory to quantifiable performance outcomes in game-like settings, it offers solid scientific proof of how competition and achievement goals influence behavior outside of entertainment.</p>
+                    <p><strong>Who it benefits:</strong> Anyone interested in motivational profiles and how achievement systems shape engagement and performance.</p>
+                    <p><strong>Limitations:</strong> Gives more of a gaming complex than just a daily life achievement aspect.</p>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2>Category 3: Emotional and Behavioral Impact</h2>
+                
+                <div class="work-item">
+                    <h3><a href="https://medium.com/@kregianmiral/obsession-with-game-achievements-6fb3586f6168" target="_blank" style="color: #667eea; text-decoration: none;">Obsession With Game Achievements</a></h3>
+                    <p><strong>Type:</strong> Article by Kregian Miral</p>
+                    <p><strong>What it covers:</strong> Gives the player some type of completion when the game is 100% done with the achievements. Also, can show the unhealthy line of obsession with the game.</p>
+                    <p><strong>Why it's valuable:</strong> Gives the reader a human-centered perspective on achievement systems.</p>
+                    <p><strong>Who it benefits:</strong> Gamers, students studying game design or psychology, and readers interested in behavioral motivation.</p>
+                    <p><strong>Limitations:</strong> The source gives the effects on behavior but lacks extensive empirical evidence.</p>
+                </div>
+
+                <div class="work-item">
+                    <h3><a href="https://withaterriblefate.com/2017/08/11/why-achievements-are-more-important-than-you-think" target="_blank" style="color: #667eea; text-decoration: none;">Why Achievements Are More Important Than You Think</a></h3>
+                    <p><strong>Type:</strong> Article - With a Terrible Fate (2017)</p>
+                    <p><strong>What it covers:</strong> This article gives insight into the emotional and psychological importance of achievements in games. It explains the value of emotional attachment to achievements beyond surface-level rewards.</p>
+                    <p><strong>Why it's valuable:</strong> It focuses on emotional engagement rather than mechanics alone.</p>
+                    <p><strong>Who it benefits:</strong> Gamers, game design students, and readers interested in narrative and emotional motivation in games.</p>
+                    <p><strong>Limitations:</strong> It lacks scientific studies, but it adds depth to understanding the topic.</p>
+                </div>
+
+                <div class="work-item">
+                    <h3><a href="https://gamequitters.com/need-accomplishment-keeps-gaming/" target="_blank" style="color: #667eea; text-decoration: none;">The Need for Accomplishment That Keeps Us Gaming</a></h3>
+                    <p><strong>Type:</strong> Article - Game Quitters</p>
+                    <p><strong>What it covers:</strong> Gives insight into how achievements can have both positive and negative effects in daily life. The author includes a personal story about how achievements affected them.</p>
+                    <p><strong>Why it's valuable:</strong> Gives a positive and negative aspect of achievement systems. It highlights that accomplishment can be very motivational growth.</p>
+                    <p><strong>Who it benefits:</strong> Students can study movements and help to understand why long-term gaming can be reduced.</p>
+                    <p><strong>Limitations:</strong> The limitations of the source from the author's self-improvement, and how gaming can reduce perspective.</p>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2>Category 4: Gamification in Daily Life and Productivity</h2>
+                
+                <div class="work-item">
+                    <h3><a href="https://www.youtube.com/watch?v=Rim2rXIbVoA" target="_blank" style="color: #667eea; text-decoration: none;">How I Made My Life a Video Game</a></h3>
+                    <p><strong>Type:</strong> YouTube Video - Better Ideas (2024)</p>
+                    <p><strong>What it covers:</strong> The creator covers how to make life like a video game by using achievements, quests, and tracking how to progress through life with levels. Gives insight into how you can bring challenges like these into a fun game.</p>
+                    <p><strong>Why it's valuable:</strong> A unique perspective on familiar game mechanisms to real-life scenarios.</p>
+                    <p><strong>Who it benefits:</strong> Students. For someone being young, it would help them get a reality check and help them build a good foundation in life.</p>
+                    <p><strong>Limitations:</strong> It's not for research purposes, but mainly just for yourself, focusing more on inspiration than evidence-based methods.</p>
+                </div>
+
+                <div class="work-item">
+                    <h3><a href="https://www.todoist.com/" target="_blank" style="color: #667eea; text-decoration: none;">Todoist – Productivity & Task Management Tool</a></h3>
+                    <p><strong>Type:</strong> Tool - Doist</p>
+                    <p><strong>What it covers:</strong> Like a game style, with little tasks you can make for yourself and click them off when you need to. Also has a streak system to show you the number of times you've done the objective.</p>
+                    <p><strong>Why it's valuable:</strong> It gives a rewarding fixture and how it can be beneficial to someone.</p>
+                    <p><strong>Who it benefits:</strong> It's a daily tool that will help you with your daily tasks.</p>
+                    <p><strong>Limitations:</strong> It focuses mainly on productivity rather than playing the game.</p>
+                </div>
+
+                <div class="work-item">
+                    <h3><a href="https://www.artofmanliness.com/health-fitness/fitness/podcast-170-level-up-your-life/" target="_blank" style="color: #667eea; text-decoration: none;">Podcast #170: "Level Up Your Life"</a></h3>
+                    <p><strong>Type:</strong> Podcast - Art of Manliness</p>
+                    <p><strong>What it covers:</strong> The podcast talks about treating real-life goals like quests in a video game. Completing small quests can help you achieve bigger goals later. This level-up system can improve your fitness, career, and habits.</p>
+                    <p><strong>Why it's valuable:</strong> The podcast shows how gamification can be used in daily life. This approach is motivating and can help people stay accountable in real life.</p>
+                    <p><strong>Who it benefits:</strong> Students or people who are studying to be better in life. Helping them build great habits and keep them motivated.</p>
+                    <p><strong>Limitations:</strong> The podcast is very much experience-based then research-based. Also is an older podcast, and ideas or concepts could have changed.</p>
+                </div>
+
+                <div class="work-item">
+                    <h3><a href="https://simply-crm.com/blog/unlocking-achievement-psychology-of-gaming-success/" target="_blank" style="color: #667eea; text-decoration: none;">Unlocking Achievement: The Psychology of Gaming Success</a></h3>
+                    <p><strong>Type:</strong> Article - Simply CRM</p>
+                    <p><strong>What it covers:</strong> The author gives a psychological explanation for why achievements in gaming feel compelling and how rewarding they are.</p>
+                    <p><strong>Why it's valuable:</strong> Gives feedback on why rewards give trigger positive feedback on gaming. It also provides great insight into why goals are great for people to stay motivated.</p>
+                    <p><strong>Who it benefits:</strong> Those who are studying psychology, motivations, or game design.</p>
+                    <p><strong>Limitations:</strong> The article is just for a general audience. It does not give the peer review aspect of the other articles.</p>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2>Category 5: Cognitive and Health Perspective</h2>
+                
+                <div class="work-item">
+                    <h3><a href="https://creyos.com/blog/the-brain-health-benefits-of-video-games" target="_blank" style="color: #667eea; text-decoration: none;">The Brain Health Benefits of Video Games</a></h3>
+                    <p><strong>Type:</strong> Article - Creyos</p>
+                    <p><strong>What it covers:</strong> The study helps with brain health and how memory and attention can help overall.</p>
+                    <p><strong>Why it's valuable:</strong> It helps counter the stereotype that video games are purely harmful by explaining how they can support mental development and cognitive flexibility.</p>
+                    <p><strong>Who it benefits:</strong> Students, parents, educators, and casual gamers interested in the cognitive effects of video games.</p>
+                    <p><strong>Limitations:</strong> The article is mainly just general knowledge of brain health.</p>
+                </div>
+            </section>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 C. Haywood. Academic Project.</p>
+            <div class="social-links">
+                <a href="https://github.com/cohaywoo" target="_blank">GitHub</a>
+                <a href="https://github.com/cohaywoo/Project-01-Curated-Collection" target="_blank">View Project Repository</a>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
